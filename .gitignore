@@ -1,0 +1,20 @@
+# Arquivos que NUNCA devem ir para o GitHub (senhas, chaves e dados pessoais)
+config.ini
+configuracoes.json
+configuracoes.json.tmp
+usuarios.json
+chave_sessao.txt
+acessos.log
+dados_restritos/
+logs/
+saida_para_claude/
+resultados/
+*.joblib
+# Bases com dados pessoais (mesmo pseudonimizadas)
+dados/Dataset A*
+dados/Dataset C*
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
