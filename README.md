@@ -86,8 +86,8 @@ Teste local, sem HTTPS: `py app.py` e `py simular_esus.py`.
 ## Equipe
 
 Grupo **Viva o SUS** – Faculdade Impacta de Tecnologia, disciplina *Data Project: Modeling & Implementation*,
-prof. Gilberto Alves Pereira: Cristiano Rodrigues de Souza, Danilo Pereira da Silva, Erickson Santos da Silva,
-Marcos Cavalcante de Araujo Filho, Raphael Hideki Asuma e Walter Augusto Alcântara Vieira.
+prof. Gilberto Alves Pereira: Cristiano Rodrigues de Souza, Danilo Pereira da Silva, Ericson Santos da Silva,
+Marcos Cavalcante de Araujo Filho, Raphael Hideki Azuma e Walter Augusto Alcântara Vieira.
 
 ## Licença
 
